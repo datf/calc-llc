@@ -11,16 +11,16 @@ updates:
       interval: 'daily'
     groups:
       production-minor-patch:
-        dependency-type: "production"
+        dependency-type: 'production'
         update-types:
-          - "minor"
-          - "patch"
+          - 'minor'
+          - 'patch'
       production-major:
-        dependency-type: "production"
+        dependency-type: 'production'
         update-types:
-          - "major"
+          - 'major'
       development-dependencies:
-        dependency-type: "development"
+        dependency-type: 'development'
     assignees:
       - 'datf'
   - package-ecosystem: 'docker' # See documentation for possible values
